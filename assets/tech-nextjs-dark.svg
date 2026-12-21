@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="79" height="25" viewBox="0 0 79 25" fill="none" role="img" aria-label="Next.js">
+  <rect x="0.5" y="0.5" width="78" height="24" rx="6" fill="#21262C" stroke="#444B52" stroke-width="1"/>
+  <g transform="translate(8.5, 4.5) scale(0.6667)">
+      <circle cx="12" cy="12" r="10" fill="#F0F6FC"/>
+      <path d="M8.5 16.5V7.5L17.2 18.6M15.5 7.5V13.5" fill="none" stroke="#0D1117" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  <text x="29.5" y="16.7" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" letter-spacing="-0.1">Next.js</text>
+</svg>
