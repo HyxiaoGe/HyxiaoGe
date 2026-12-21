@@ -1,17 +1,27 @@
-name: Generate Snake
+name: Generate Profile Assets
 
 on:
   schedule:
-    - cron: "0 0 * * *"  # 每天 UTC 00 点运行一次
+    - cron: "0 */12 * * *"  # 每 12 小时自动刷新一次贪吃蛇与统计卡片
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
 
-      - name: Generate snake
+      - name: Restore previous gh-pages assets as fallback
+        run: |
+          mkdir -p dist prev
+          if git fetch origin gh-pages --depth=1; then
+            git archive origin/gh-pages | tar -x -C prev || true
+          fi
+
+      - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -21,8 +31,41 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Pre-render GitHub Stats and Top Languages SVGs
+        run: |
+          set -euo pipefail
+          BASE="https://github-readme-stats-nine-rouge-81.vercel.app"
+          STATS_QUERY="username=HyxiaoGe&show_icons=true&include_all_commits=true&count_private=true"
+          LANGS_QUERY="username=HyxiaoGe&hide=javascript,css,html,php,freemarker,scss,stylus&count_private=true&layout=compact"
+
+          fetch_svg() {
+            local url="$1"
+            local out="$2"
+            local name
+            name="$(basename "$out")"
+            local tmp="${out}.tmp"
+            if curl -fsSL --retry 4 --retry-delay 4 --max-time 30 "$url" -o "$tmp" \
+              && grep -q "<svg" "$tmp" \
+              && ! grep -qi "Something went wrong" "$tmp"; then
+              mv "$tmp" "$out"
+              echo "[OK] $name updated"
+            elif [[ -f "prev/$name" ]]; then
+              rm -f "$tmp"
+              cp "prev/$name" "$out"
+              echo "[FALLBACK] $name restored from previous gh-pages"
+            else
+              echo "[ERROR] Failed to fetch $name and no fallback exists" >&2
+              exit 1
+            fi
+          }
+
+          fetch_svg "${BASE}/api?${STATS_QUERY}" "dist/stats-light.svg"
+          fetch_svg "${BASE}/api?${STATS_QUERY}&theme=github_dark" "dist/stats-dark.svg"
+          fetch_svg "${BASE}/api/top-langs?${LANGS_QUERY}" "dist/langs-light.svg"
+          fetch_svg "${BASE}/api/top-langs?${LANGS_QUERY}&theme=github_dark" "dist/langs-dark.svg"
+
       - name: Deploy via GitHub Pages
-        uses: crazy-max/ghaction-github-pages@v3
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: gh-pages
           build_dir: dist
