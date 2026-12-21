@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="26" viewBox="0 0 99 26" fill="none" role="img" aria-label="OpenClaw">
+  <defs>
+    <linearGradient id="bg-openclaw-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1C2128"/>
+      <stop offset="100%" stop-color="#13171D"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="98" height="25" rx="12.5" fill="url(#bg-openclaw-dark)" stroke="#30363D" stroke-width="1"/>
+  <g transform="translate(9.5, 5.0) scale(0.16)">
+      <!-- Antennae -->
+      <path d="M44 30 C38 16, 26 11, 14 10" fill="none" stroke="#F2555A" stroke-width="5" stroke-linecap="round"/>
+      <path d="M56 30 C62 16, 74 11, 86 10" fill="none" stroke="#F2555A" stroke-width="5" stroke-linecap="round"/>
+      <!-- Arms to claws -->
+      <path d="M39 44 C29 42, 22 36, 20 29" fill="none" stroke="#C83232" stroke-width="7" stroke-linecap="round"/>
+      <path d="M61 44 C71 42, 78 36, 80 29" fill="none" stroke="#C83232" stroke-width="7" stroke-linecap="round"/>
+      <!-- Left & Right Pincer Claws (open V notch) -->
+      <path d="M18 35 C8 33, 6 20, 14 14 C19 10, 25 13, 23 19 L19 23 L26 21 C31 20, 33 27, 28 32 C25 35, 21 36, 18 35 Z" fill="#F2555A"/>
+      <path d="M82 35 C92 33, 94 20, 86 14 C81 10, 75 13, 77 19 L81 23 L74 21 C69 20, 67 27, 72 32 C75 35, 79 36, 82 35 Z" fill="#F2555A"/>
+      <!-- Walking legs -->
+      <path d="M39 53 L26 57 M39 63 L28 69 M61 53 L74 57 M61 63 L72 69" stroke="#F2555A" stroke-width="5" stroke-linecap="round"/>
+      <!-- Carapace & Tail Fan -->
+      <path d="M50 26 C59 26, 63 36, 61 49 C60 58, 57 68, 55 76 L65 88 C60 92, 54 92, 50 89 C46 92, 40 92, 35 88 L45 76 C43 68, 40 58, 39 49 C37 36, 41 26, 50 26 Z" fill="#F2555A"/>
+      <!-- Eyes -->
+      <circle cx="45" cy="33" r="2.6" fill="#FFFFFF"/>
+      <circle cx="55" cy="33" r="2.6" fill="#FFFFFF"/>
+    </g>
+  <text x="31.5" y="17.2" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" letter-spacing="-0.1">OpenClaw</text>
+</svg>

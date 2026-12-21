@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="122" height="26" viewBox="0 0 122 26" fill="none" role="img" aria-label="Hermes Agent">
+  <defs>
+    <linearGradient id="bg-hermes-agent-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1C2128"/>
+      <stop offset="100%" stop-color="#13171D"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="121" height="25" rx="12.5" fill="url(#bg-hermes-agent-dark)" stroke="#30363D" stroke-width="1"/>
+  <g transform="translate(9.5, 5.0) scale(0.16)">
+      <!-- Left & Right Messenger Wings -->
+      <path d="M45 32 C33 20, 17 18, 8 23 C14 31, 23 35, 34 36 C21 37, 14 42, 12 47 C22 48, 34 45, 45 40 Z" fill="#FCD37D"/>
+      <path d="M55 32 C67 20, 83 18, 92 23 C86 31, 77 35, 66 36 C79 37, 86 42, 88 47 C78 48, 66 45, 55 40 Z" fill="#FCD37D"/>
+      <!-- Central Staff & Finial Orb -->
+      <line x1="50" y1="20" x2="50" y2="90" stroke="#F5B942" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="50" cy="15" r="7.5" fill="#F5B942"/>
+      <!-- Intertwined Caduceus Loops -->
+      <path d="M36 52 C36 44, 64 44, 64 55 C64 65, 37 66, 37 76 C37 82, 44 85, 50 85" fill="none" stroke="#F5B942" stroke-width="5.8" stroke-linecap="round"/>
+      <path d="M64 52 C64 44, 36 44, 36 55 C36 65, 63 66, 63 76 C63 82, 56 85, 50 85" fill="none" stroke="#F5B942" stroke-width="5.8" stroke-linecap="round"/>
+    </g>
+  <text x="31.5" y="17.2" fill="#E6EDF3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" letter-spacing="-0.1">Hermes Agent</text>
+</svg>

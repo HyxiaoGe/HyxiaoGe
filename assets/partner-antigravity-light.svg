@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="26" viewBox="0 0 101 26" fill="none" role="img" aria-label="Antigravity">
+  <defs>
+    <linearGradient id="bg-antigravity-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <linearGradient id="agyBase-light" x1="25%" y1="10%" x2="55%" y2="85%">
+      <stop offset="0%" stop-color="#FBBC04"/>
+      <stop offset="28%" stop-color="#34A853"/>
+      <stop offset="62%" stop-color="#1A73E8"/>
+      <stop offset="100%" stop-color="#2575FC"/>
+    </linearGradient>
+    <radialGradient id="agyRed-light" cx="68%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#EA4335" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#EA4335" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#EA4335" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="agyClip-light">
+      <path d="M85.2843 88.0301C90.1329 91.6664 97.4057 89.2422 90.7389 82.5755C70.7389 63.1816 74.9813 9.84827 50.1329 9.84827C25.2843 9.84827 29.5267 63.1816 9.52673 82.5755C2.25402 89.8483 10.1328 91.6664 14.9813 88.0301C33.7692 75.3028 32.5571 52.8786 50.1329 52.8786C67.7086 52.8786 66.4965 75.3028 85.2843 88.0301Z"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="100" height="25" rx="12.5" fill="url(#bg-antigravity-light)" stroke="#D0D7DE" stroke-width="1"/>
+  <g transform="translate(9.5, 5.0) scale(0.16)">
+      <g clip-path="url(#agyClip-light)">
+        <rect x="0" y="0" width="100" height="100" fill="url(#agyBase-light)"/>
+        <rect x="0" y="0" width="100" height="100" fill="url(#agyRed-light)"/>
+      </g>
+    </g>
+  <text x="31.5" y="17.2" fill="#1F2328" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" letter-spacing="-0.1">Antigravity</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="51" height="26" viewBox="0 0 51 26" fill="none" role="img" aria-label="pi">
+  <defs>
+    <linearGradient id="bg-pi-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.5" y="0.5" width="50" height="25" rx="12.5" fill="url(#bg-pi-light)" stroke="#D0D7DE" stroke-width="1"/>
+  <g transform="translate(10.5, 6.0) scale(0.025)">
+      <path d="M420 280H280V140H0V0H420V280Z" fill="#0D9488"/>
+      <path d="M560 560H420V280H560V560Z" fill="#0D9488"/>
+      <path d="M140 560H0V140H140V280H280V420H140V560Z" fill="#0D9488"/>
+    </g>
+  <text x="30.5" y="17.2" fill="#1F2328" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" letter-spacing="-0.1">pi</text>
+</svg>
